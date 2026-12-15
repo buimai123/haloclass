@@ -1,0 +1,10 @@
+{
+  "name": "Remix Remix ClassroomSpeak AI - Trợ Lý Tiếng Anh Giao Tiếp Lớp Học",
+  "description": "Trợ lý ảo giáo viên tiếng Anh trên lớp: dịch lời giảng và khẩu lệnh sang tiếng Anh tự nhiên, phát âm giọng chuẩn bản xứ và hiển thị giáo viên ảo hoạt hình tương tác sinh động cho laptop và điện thoại.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
